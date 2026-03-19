@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuestro 1 año ❤️</title>
+<style>
+  body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #ffe6f0;
+    color: #333;
+  }
+  h1 {
+    color: #ff4d88;
+  }
+  img {
+    width: 200px;
+    border-radius: 15px;
+    margin: 10px;
+  }
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Feliz 1 año mi amor ❤️</h1>
+
+<div class="card">
+  <p>
+    Gracias por este año tan lindo contigo.  
+    Por cada risa, cada abrazo y cada momento.  
+    Te amo muchísimo 💖
+  </p>
+</div>
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+
+<div class="card">
+  <p id="contador"></p>
+</div>
+
+<script>
+  const inicio = new Date("2025-03-23"); // cambia esta fecha
+  const hoy = new Date();
+
+  const diferencia = Math.floor((hoy - inicio) / (1000 * 60 * 60 * 24));
+
+  document.getElementById("contador").innerText =
+    "Llevamos " + diferencia + " días juntos ❤️";
+</script>
+
+</body>
+</html>
